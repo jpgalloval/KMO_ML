@@ -1,0 +1,2 @@
+,scale,best_params,MAE,RMSE,R2
+SVR,1,"{'SVR__C': np.float64(316.2277660168379), 'SVR__epsilon': np.float64(0.31622776601683794), 'SVR__gamma': np.float64(1e-06), 'SVR__kernel': 'rbf'}",0.7949555218255949,0.9561496180768537,0.28492178790211975

@@ -1,0 +1,237 @@
+{
+    "Ridge": {
+        "class_path": "sklearn.linear_model.Ridge",
+        "parameters": {
+            "Ridge__alpha": [
+                0.001,
+                0.01,
+                0.1,
+                1,
+                10,
+                100,
+                1000
+            ]
+        },
+        "scale": 1
+    },
+    "Lasso": {
+        "class_path": "sklearn.linear_model.Lasso",
+        "parameters": {
+            "Lasso__alpha": [
+                0.0001,
+                0.001,
+                0.01,
+                0.1,
+                1
+            ],
+            "Lasso__max_iter": [
+                20000
+            ]
+        },
+        "scale": 1
+    },
+    "ElasticNet": {
+        "class_path": "sklearn.linear_model.ElasticNet",
+        "parameters": {
+            "ElasticNet__alpha": [
+                0.0001,
+                0.001,
+                0.01,
+                0.1,
+                1
+            ],
+            "ElasticNet__l1_ratio": [
+                0.1,
+                0.5,
+                0.9
+            ],
+            "ElasticNet__max_iter": [
+                20000
+            ]
+        },
+        "scale": 1
+    },
+    "SVR": {
+        "class_path": "sklearn.svm.SVR",
+        "parameters": {
+            "SVR__C": [
+                0.1,
+                1,
+                10,
+                100
+            ],
+            "SVR__gamma": [
+                "scale",
+                0.0001,
+                0.001,
+                0.01,
+                0.1
+            ],
+            "SVR__epsilon": [
+                0.01,
+                0.1,
+                0.2
+            ],
+            "SVR__kernel": [
+                "rbf"
+            ]
+        },
+        "scale": 1
+    },
+    "KernelRidge": {
+        "class_path": "sklearn.kernel_ridge.KernelRidge",
+        "parameters": {
+            "KernelRidge__alpha": [
+                0.001,
+                0.01,
+                0.1,
+                1,
+                10,
+                100,
+                1000
+            ],
+            "KernelRidge__gamma": [
+                0.0001,
+                0.001,
+                0.01,
+                0.1
+            ],
+            "KernelRidge__kernel": [
+                "rbf"
+            ]
+        },
+        "scale": 1
+    },
+    "RandomForestRegressor": {
+        "class_path": "sklearn.ensemble.RandomForestRegressor",
+        "parameters": {
+            "n_estimators": [
+                200,
+                500
+            ],
+            "max_depth": [
+                2,
+                4,
+                8,
+                null
+            ],
+            "min_samples_leaf": [
+                1,
+                2,
+                4
+            ],
+            "max_features": [
+                "sqrt",
+                0.3,
+                1.0
+            ],
+            "random_state": [
+                42
+            ]
+        },
+        "scale": 0
+    },
+    "GradientBoostingRegressor": {
+        "class_path": "sklearn.ensemble.GradientBoostingRegressor",
+        "parameters": {
+            "n_estimators": [
+                50,
+                100,
+                200
+            ],
+            "learning_rate": [
+                0.01,
+                0.05,
+                0.1
+            ],
+            "max_depth": [
+                1,
+                2,
+                3
+            ],
+            "min_samples_leaf": [
+                2,
+                4
+            ],
+            "random_state": [
+                42
+            ]
+        },
+        "scale": 0
+    },
+    "GaussianProcessRegressor": {
+        "class_path": "sklearn.gaussian_process.GaussianProcessRegressor",
+        "parameters": {
+            "GaussianProcessRegressor__alpha": [
+                0.0001,
+                0.001,
+                0.01,
+                0.1,
+                1
+            ],
+            "GaussianProcessRegressor__normalize_y": [
+                true,
+                false
+            ],
+            "GaussianProcessRegressor__random_state": [
+                42
+            ]
+        },
+        "scale": 1
+    },
+    "KNeighborsRegressor": {
+        "class_path": "sklearn.neighbors.KNeighborsRegressor",
+        "parameters": {
+            "KNeighborsRegressor__n_neighbors": [
+                2,
+                3,
+                5,
+                7
+            ],
+            "KNeighborsRegressor__weights": [
+                "uniform",
+                "distance"
+            ],
+            "KNeighborsRegressor__p": [
+                1,
+                2
+            ]
+        },
+        "scale": 1
+    },
+    "XGBRegressor": {
+        "class_path": "xgboost.XGBRegressor",
+        "parameters": {
+            "n_estimators": [
+                50,
+                100,
+                200
+            ],
+            "max_depth": [
+                1,
+                2,
+                3
+            ],
+            "learning_rate": [
+                0.03,
+                0.1
+            ],
+            "reg_alpha": [
+                0,
+                0.1,
+                1
+            ],
+            "reg_lambda": [
+                1,
+                10
+            ],
+            "random_state": [
+                42
+            ],
+            "n_jobs": [
+                1
+            ]
+        },
+        "scale": 0
+    }
+}

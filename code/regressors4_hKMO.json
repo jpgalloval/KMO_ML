@@ -1,0 +1,26 @@
+{
+    "SVR": {
+        "scale": 1,
+        "parameters": {
+            "SVR__C": {
+                "__type__": "np_logspace",
+                "start": -3,
+                "stop": 3,
+                "num": 13
+            },
+            "SVR__gamma": {
+                "__type__": "np_logspace",
+                "start": -6,
+                "stop": 1,
+                "num": 15
+            },
+            "SVR__epsilon": {
+                "__type__": "np_logspace",
+                "start": -3,
+                "stop": 0,
+                "num": 7
+            },
+            "SVR__kernel": ["rbf"]
+        }
+    }
+}
