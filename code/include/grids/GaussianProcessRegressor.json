@@ -1,0 +1,20 @@
+{
+    "GaussianProcessRegressor": {
+        "scale": 1,
+        "parameters": {
+            "GaussianProcessRegressor__alpha": {
+                "__type__": "np_logspace",
+                "start": -10,
+                "stop": 3,
+                "num": 27
+            },
+            "GaussianProcessRegressor__normalize_y": [
+                true,
+                false
+            ],
+            "GaussianProcessRegressor__random_state": [
+                42
+            ]
+        }
+    }
+}

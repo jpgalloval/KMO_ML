@@ -1,0 +1,37 @@
+{
+    "KernelRidge": {
+        "scale": 1,
+        "parameters": {
+            "KernelRidge__alpha": {
+                "__type__": "np_logspace",
+                "start": -6,
+                "stop": 3,
+                "num": 19
+            },
+            "KernelRidge__gamma": {
+                "__type__": "np_logspace",
+                "start": -6,
+                "stop": 1,
+                "num": 15
+            },
+            "KernelRidge__kernel": [
+                "linear",
+                "rbf",
+                "poly",
+                "laplacian"
+            ],
+            "KernelRidge__degree": [
+                2,
+                3,
+                4,
+                5
+            ],
+            "KernelRidge__coef0": [
+                0,
+                0.5,
+                1,
+                2
+            ]
+        }
+    }
+}

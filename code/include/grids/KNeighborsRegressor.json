@@ -1,0 +1,23 @@
+{
+    "KNeighborsRegressor": {
+        "scale": 1,
+        "parameters": {
+            "KNeighborsRegressor__n_neighbors": {
+                "__type__": "np_arange",
+                "start": 1,
+                "stop": 21,
+                "step": 1
+            },
+            "KNeighborsRegressor__weights": [
+                "uniform",
+                "distance"
+            ],
+            "KNeighborsRegressor__p": [
+                1,
+                2,
+                3,
+                4
+            ]
+        }
+    }
+}

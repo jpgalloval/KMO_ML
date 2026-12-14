@@ -61,13 +61,13 @@ def run_all_regressions(X,y,regressors, output_path="results.csv"):
         parameters = regressor_info["parameters"]
         scale = regressor_info["scale"]
         if scale == 0:
-            cv = GridSearchCV(regressor, parameters, cv=5)
+            cv = GridSearchCV(regressor, parameters, cv=5, n_jobs=-1, verbose=2)
         else:
             reg_pipe = Pipeline([
                 ("scaler", StandardScaler()),
                 (regressor_name, regressor)
             ])
-            cv = GridSearchCV(reg_pipe, parameters, cv=5)
+            cv = GridSearchCV(reg_pipe, parameters, cv=5, n_jobs=-1, verbose=2)
         cv.fit(X, y)
         print("Best parameters: ")
         print(cv.best_params_)

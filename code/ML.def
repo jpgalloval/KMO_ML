@@ -1,0 +1,20 @@
+Bootstrap: docker
+From: condaforge/miniforge3:latest
+
+%post
+    mamba create -y -n ML -c conda-forge \
+        python=3.12 \
+        numpy \
+        pandas \
+        scipy \
+        scikit-learn \
+        xgboost \
+        joblib
+
+    mamba clean --all -y
+
+%environment
+    export PATH=/opt/conda/envs/ML/bin:$PATH
+
+%runscript
+    exec python "$@"
