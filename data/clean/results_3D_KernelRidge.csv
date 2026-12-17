@@ -1,0 +1,2 @@
+,scale,best_params,MAE,RMSE,R2
+KernelRidge,1,"{'KernelRidge__alpha': np.float64(0.1), 'KernelRidge__coef0': 2, 'KernelRidge__degree': 5, 'KernelRidge__gamma': np.float64(1e-06), 'KernelRidge__kernel': 'poly'}",0.7600699843483608,0.900763623302438,0.36536574159234725

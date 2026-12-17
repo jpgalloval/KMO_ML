@@ -1,0 +1,2 @@
+,scale,best_params,MAE,RMSE,R2
+GaussianProcessRegressor,1,"{'GaussianProcessRegressor__alpha': np.float64(1.0), 'GaussianProcessRegressor__normalize_y': True, 'GaussianProcessRegressor__random_state': 42}",0.9406694500744649,1.1297869437181889,0.0016221506561726606

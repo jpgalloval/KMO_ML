@@ -1,0 +1,13 @@
+{
+    "GaussianProcessRegressor": {
+        "scale": 1,
+        "best_params": {
+            "GaussianProcessRegressor__alpha": 1.0,
+            "GaussianProcessRegressor__normalize_y": true,
+            "GaussianProcessRegressor__random_state": 42
+        },
+        "MAE": 0.9406694500744649,
+        "RMSE": 1.1297869437181889,
+        "R2": 0.0016221506561726606
+    }
+}

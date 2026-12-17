@@ -1,0 +1,15 @@
+{
+    "KernelRidge": {
+        "scale": 1,
+        "best_params": {
+            "KernelRidge__alpha": 0.1,
+            "KernelRidge__coef0": 2,
+            "KernelRidge__degree": 5,
+            "KernelRidge__gamma": 1e-06,
+            "KernelRidge__kernel": "poly"
+        },
+        "MAE": 0.7600699843483608,
+        "RMSE": 0.900763623302438,
+        "R2": 0.36536574159234725
+    }
+}
